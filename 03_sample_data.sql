@@ -26,14 +26,14 @@ INSERT INTO Accounts
 (account_id, customer_id, account_number, account_type, balance)
 VALUES
 (1, 1, 'ICICI100001', 'Savings', 38000),
-(2, 1, 'ICICI100002', 'Current', 137000),
-(3, 2, 'ICICI100003', 'Savings', 75000),
-(4, 3, 'ICICI100004', 'Savings', 30000),
-(5, 4, 'ICICI100005', 'Current', 95000),
-(6, 5, 'ICICI100006', 'Savings', 150000),
-(7, 6, 'ICICI100007', 'Savings', 45000),
-(8, 7, 'ICICI100008', 'Current', 80000),
-(9, 8, 'ICICI100009', 'Savings', 65000),
+(2, 1, 'ICICI100002', 'Current', 112000),
+(3, 2, 'ICICI100003', 'Savings', 63000),
+(4, 3, 'ICICI100004', 'Savings', 22000),
+(5, 4, 'ICICI100005', 'Current', 105000),
+(6, 5, 'ICICI100006', 'Savings', 125000),
+(7, 6, 'ICICI100007', 'Savings', 47000),
+(8, 7, 'ICICI100008', 'Current', 68000),
+(9, 8, 'ICICI100009', 'Savings', 69000),
 (10, 9, 'ICICI100010', 'Savings', 10000);
 
 
